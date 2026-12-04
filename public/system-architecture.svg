@@ -48,10 +48,10 @@
   <text x="104" y="350" class="body">A welcoming, responsive home for readers.</text>
   <text x="104" y="380" class="small">Public pages · Catalogue search · Book details · Visit information</text>
   <g transform="translate(104 407)">
-    <rect width="122" height="36" rx="18" fill="#f8f4ed"/><text x="61" y="23" text-anchor="middle" class="small">Home & About</text>
+    <rect width="122" height="36" rx="18" fill="#f8f4ed"/><text x="61" y="23" text-anchor="middle" class="small">Home &amp; About</text>
     <rect x="133" width="116" height="36" rx="18" fill="#f8f4ed"/><text x="191" y="23" text-anchor="middle" class="small">Book Search</text>
     <rect x="260" width="112" height="36" rx="18" fill="#f8f4ed"/><text x="316" y="23" text-anchor="middle" class="small">Availability</text>
-    <rect x="383" width="122" height="36" rx="18" fill="#f8f4ed"/><text x="444" y="23" text-anchor="middle" class="small">Contact & Hours</text>
+    <rect x="383" width="122" height="36" rx="18" fill="#f8f4ed"/><text x="444" y="23" text-anchor="middle" class="small">Contact &amp; Hours</text>
   </g>
   <g transform="translate(980 286)">
     <rect width="315" height="146" rx="16" fill="#faf7f1" stroke="#e9dfd4"/>
