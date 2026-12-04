@@ -1,0 +1,88 @@
+export const books = [
+  {
+    id: "island-of-a-thousand-mirrors",
+    title: "Island of a Thousand Mirrors",
+    author: "Nayomi Munaweera",
+    category: "Fiction",
+    isbn: "978-1-250-02791-4",
+    year: 2012,
+    description:
+      "A lyrical, multigenerational story tracing two families across the years of Sri Lanka's civil conflict, and the lives shaped by its unfolding history.",
+    available: 2,
+    copies: 4,
+    cover: "ISLAND OF A THOUSAND MIRRORS",
+    coverTone: "cover-plum",
+  },
+  {
+    id: "the-garden-of-evening-mists",
+    title: "The Garden of Evening Mists",
+    author: "Tan Twan Eng",
+    category: "Fiction",
+    isbn: "978-0-8021-2051-1",
+    year: 2012,
+    description:
+      "In the Cameron Highlands, a woman seeks to create a Japanese garden and discovers the quiet weight of memory, loss, and forgiveness.",
+    available: 1,
+    copies: 3,
+    cover: "THE GARDEN OF EVENING MISTS",
+    coverTone: "cover-forest",
+  },
+  {
+    id: "the-art-of-stillness",
+    title: "The Art of Stillness",
+    author: "Pico Iyer",
+    category: "Mindfulness",
+    isbn: "978-1-59463-401-5",
+    year: 2014,
+    description:
+      "A thoughtful invitation to step back from the rush of everyday life and rediscover the value of pause, quiet, and attention.",
+    available: 3,
+    copies: 3,
+    cover: "THE ART OF STILLNESS",
+    coverTone: "cover-ochre",
+  },
+  {
+    id: "a-brief-history-of-everything",
+    title: "A Brief History of Everything",
+    author: "Bill Bryson",
+    category: "Science",
+    isbn: "978-0-7679-0818-4",
+    year: 2003,
+    description:
+      "An engaging tour through the big questions of science, from the origins of the universe to the astonishing story of life on Earth.",
+    available: 0,
+    copies: 2,
+    cover: "A BRIEF HISTORY OF EVERYTHING",
+    coverTone: "cover-sky",
+  },
+  {
+    id: "the-creative-act",
+    title: "The Creative Act",
+    author: "Rick Rubin",
+    category: "Arts & Culture",
+    isbn: "978-0-593-53790-2",
+    year: 2023,
+    description:
+      "A generous collection of meditations on the creative process and the ways curiosity can open a path to making something new.",
+    available: 2,
+    copies: 2,
+    cover: "THE CREATIVE ACT",
+    coverTone: "cover-rose",
+  },
+  {
+    id: "the-very-hungry-caterpillar",
+    title: "The Very Hungry Caterpillar",
+    author: "Eric Carle",
+    category: "Children",
+    isbn: "978-0-399-22690-8",
+    year: 1969,
+    description:
+      "A much-loved picture-book classic following a tiny caterpillar on its colorful journey from egg to butterfly.",
+    available: 4,
+    copies: 5,
+    cover: "THE VERY HUNGRY CATERPILLAR",
+    coverTone: "cover-mint",
+  },
+];
+
+export const categories = ["All books", ...new Set(books.map((book) => book.category))];
