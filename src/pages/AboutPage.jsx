@@ -1,6 +1,5 @@
 import { ArrowRight, BookOpen, Heart, LibraryBig, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-import ArchitectureSection from "../components/ArchitectureSection";
 import PageIntro from "../components/PageIntro";
 
 function AboutPage() {
@@ -39,7 +38,6 @@ function AboutPage() {
           </div>
         </div>
       </section>
-      <ArchitectureSection />
     </>
   );
 }

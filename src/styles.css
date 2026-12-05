@@ -165,7 +165,7 @@ h1, h2, h3, p { margin-top: 0; }
 .page-lead { max-width: 490px; margin: 21px 0 0; color: #786b60; font-size: 15px; line-height: 1.8; }
 
 .about-story { display: grid; grid-template-columns: .92fr 1fr; align-items: center; gap: clamp(45px, 8vw, 110px); padding-top: 12px; padding-bottom: 100px; }
-.about-image { position: relative; width: calc(100% + var(--bleed)); min-height: 388px; margin-left: calc(0px - var(--bleed)); overflow: hidden; display: grid; place-items: center; color: #fff6e8; background: #64705b; }
+.about-image { position: relative; width: 100%; min-height: 388px; overflow: hidden; display: grid; place-items: center; color: #fff6e8; background: #64705b; }
 .about-image::before { position: absolute; inset: 14px; border: 1px solid rgba(255,255,255,.4); content: ""; }
 .about-image-sun { position: absolute; top: 45px; left: 50%; width: 165px; height: 165px; background: #d79521; border-radius: 50%; opacity: .9; transform: translateX(-50%); }
 .about-image-frame { position: relative; z-index: 1; width: 160px; height: 190px; display: grid; place-items: center; margin-top: 53px; color: #fff2df; background: #5a2130; border: 1px solid rgba(255,255,255,.32); box-shadow: 14px 17px 0 rgba(56, 41, 33, .18); }
@@ -383,7 +383,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-description { margin-top: 19px; font-size: 14px; }
   .hero-art { inset: 0; width: 100%; height: 100%; margin: 0; }
   .hero-counter { display: none; }
-  .about-image { width: calc(100% + var(--bleed) + var(--bleed)); margin-inline: calc(0px - var(--bleed)); }
+  .about-image { width: 100%; margin-inline: 0; }
   .hero-counter { bottom: 19px; }
   .welcome-inner { min-height: 155px; grid-template-columns: 1fr auto; gap: 10px; padding-block: 20px; }
   .welcome-label { grid-column: 1 / -1; }
