@@ -18,7 +18,7 @@ The catalogue and opening-hours details are illustrative sample content. Koha an
 - `src/components/` — shared navigation, footer, book cards, and page sections
 - `src/pages/` — route-level pages
 - `src/data/` — sample catalogue content
-- `src/styles.css` — shared theme and responsive styles
+- `src/theme.css` — shared theme and responsive styles
 
 ## Architecture
 
