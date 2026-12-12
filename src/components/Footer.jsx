@@ -1,46 +1,49 @@
-import { ArrowUpRight, BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Facebook, Youtube } from "lucide-react";
+import { navigation } from "../data/navigation";
+import { templeAddress, templeLocation } from "../data/site";
 
 export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="page-width footer-main">
         <div className="footer-identity">
-          <Link to="/" className="brand footer-brand" aria-label="Vajirarama Library home">
-            <img className="brand-logo" src="/vajirarama-seal.png" alt="Vajirarama temple seal" />
+          <Link to="/" className="brand footer-brand" aria-label="Siri Vajirārāma Library home">
+            <img className="brand-logo" src="/vajirarama-seal.png" alt="" />
             <span className="brand-copy">
-              <span className="brand-name">Vajirarama Library</span>
-              <span className="brand-caption">COLOMBO 04 · SRI LANKA</span>
+              <span className="brand-name">Siri Vajirārāma Library</span>
+              <span className="brand-caption">{templeLocation}</span>
             </span>
           </Link>
-          <p className="footer-blessing">A welcoming place to read, learn, and discover something new.</p>
+          <p>Apārutā tesaṃ amatassa dvārā<br />Open are the doors to the deathless</p>
         </div>
-
-        <div className="footer-column">
+        <nav className="footer-explore" aria-label="Footer navigation">
           <h2>Explore</h2>
-          <Link to="/">Home</Link>
-          <Link to="/about">About the library</Link>
-          <Link to="/catalogue">Browse catalogue</Link>
-          <Link to="/availability">Book availability</Link>
-        </div>
-
-        <div className="footer-column">
+          {navigation.map((link) => <Link key={link.to} to={link.to}>{link.label}</Link>)}
+        </nav>
+        <div className="footer-visit">
           <h2>Visit</h2>
-          <Link to="/hours">Opening hours</Link>
-          <Link to="/contact">Contact & location</Link>
-          <p className="footer-muted">Library address and contact details to be confirmed.</p>
+          <p className="footer-address">{templeAddress}</p>
+          <a href="tel:+94112592140">011 259 2140</a>
+          <a href="mailto:library@vajirarama.lk">library@vajirarama.lk</a>
         </div>
-
-        <div className="footer-column footer-connect">
-          <h2>Library</h2>
-          <p>Find a quiet corner, follow your curiosity, and make time for a story.</p>
-          <Link to="/catalogue" className="footer-explore">Find your next read <ArrowUpRight size={14} /></Link>
-          <BookOpen className="footer-book-mark" size={24} strokeWidth={1.3} aria-hidden="true" />
+        <div className="footer-connect">
+          <h2>Connect</h2>
+          <a href="https://www.facebook.com/share/1BJnNoDiqm/" target="_blank" rel="noreferrer">
+            <Facebook size={16} /> Facebook
+          </a>
+          <a href="https://youtube.com/@sirivajiraramayacolombo0429?feature=shared" target="_blank" rel="noreferrer">
+            <Youtube size={16} /> YouTube
+          </a>
+          <p className="footer-official">
+            Official information is published at{" "}
+            <a href="https://vajirarama.lk" target="_blank" rel="noreferrer">vajirarama.lk</a>
+          </p>
         </div>
       </div>
       <div className="page-width footer-bottom">
-        <span>© {new Date().getFullYear()} Vajirarama Library</span>
-        <span>With care for every reader.</span>
+        <span>© {new Date().getFullYear()} Siri Vajirārāma Library</span>
+        <span>{templeAddress}</span>
       </div>
     </footer>
   );

@@ -1,95 +1,72 @@
-import { useState } from "react";
-import { ArrowRight, ArrowUpRight, Clock3, Heart, Search } from "lucide-react";
-import { Link, useNavigate } from "react-router-dom";
-import BookCard from "../components/BookCard";
-import { books } from "../data/books";
+import { ArrowRight, BookOpen, Landmark, ScrollText } from "lucide-react";
+import { Link } from "react-router-dom";
 
 function HomePage() {
-  const navigate = useNavigate();
-  const [search, setSearch] = useState("");
-
-  function searchCatalogue(event) {
-    event.preventDefault();
-    navigate(`/catalogue${search.trim() ? `?q=${encodeURIComponent(search.trim())}` : ""}`);
-  }
-
   return (
     <>
-      <section className="hero page-width">
-        <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-line" /> A library for curious minds</p>
-          <h1>A little more<br />wonder in <em>every day.</em></h1>
-          <p className="hero-description">
-            Find a story to get lost in, a quiet corner to gather your thoughts, and a community that feels like yours.
+      <section className="home-banner">
+        <div className="home-banner-content page-width">
+          <p className="eyebrow">A centre for Buddhist learning and research</p>
+          <h1>Siri Vajirārāma<br />Library</h1>
+          <p className="home-motto">Apārutā tesaṃ amatassa dvārā</p>
+          <p className="home-translation">Open are the doors to the deathless</p>
+          <Link className="button button-light" to="/collection">
+            Explore the collection <ArrowRight size={17} />
+          </Link>
+        </div>
+      </section>
+
+      <section className="home-intro page-width">
+        <div className="home-intro-heading">
+          <p className="eyebrow">A living heritage</p>
+          <h2>Knowledge gathered<br />across generations.</h2>
+        </div>
+        <div className="home-intro-copy">
+          <p>
+            Rooted in the scholarly tradition of Siri Vajirārāma, the library
+            preserves Buddhist learning and a wide-ranging collection for
+            readers, students and researchers.
           </p>
-          <form className="hero-search" onSubmit={searchCatalogue}>
-            <Search size={19} />
-            <input
-              aria-label="Search books, authors, or topics"
-              placeholder="What would you like to read?"
-              value={search}
-              onChange={(event) => setSearch(event.target.value)}
-            />
-            <button type="submit" aria-label="Search catalogue"><ArrowRight size={19} /></button>
-          </form>
-          <div className="hero-small-links">
-            <Link to="/catalogue">Browse the catalogue <ArrowUpRight size={14} /></Link>
-            <span>or</span>
-            <Link to="/hours">come by for a visit</Link>
-          </div>
-        </div>
-        <div className="hero-art" aria-label="An illustrated stack of books and a leafy branch">
-          <div className="art-sun" />
-          <div className="art-caption">A good day<br />starts with a page.</div>
-          <div className="art-plant art-plant-one" />
-          <div className="art-plant art-plant-two" />
-          <div className="art-books">
-            <div className="book-art book-art-one"><span>THE QUIET<br />BETWEEN</span><small>NOTES ON LIFE</small></div>
-            <div className="book-art book-art-two"><span>FIELD<br />GUIDE</span><small>TO WONDER</small></div>
-            <div className="book-art book-art-three"><span>THE<br />LONG WAY<br />HOME</span></div>
-          </div>
-          <div className="art-stamp"><span>READ</span><Heart size={13} fill="currentColor" /><span>GROW</span></div>
-          <span className="art-spark art-spark-one">✳</span>
-          <span className="art-spark art-spark-two">✳</span>
-          <div className="art-floor" />
-        </div>
-        <div className="hero-counter"><span>01</span><i /> A place to belong</div>
-      </section>
-
-      <section className="welcome-strip">
-        <div className="page-width welcome-inner">
-          <div className="welcome-label"><span className="tiny-sun">✳</span> YOUR NEIGHBOURHOOD LIBRARY</div>
-          <p>Come for the books.<br /><em>Stay for the feeling.</em></p>
-          <Link to="/about" className="text-arrow">Get to know us <ArrowRight size={15} /></Link>
+          <Link className="text-link" to="/about">
+            Discover the library’s history <ArrowRight size={16} />
+          </Link>
         </div>
       </section>
 
-      <section className="section page-width feature-section">
+      <section className="heritage-band">
+        <div className="page-width heritage-grid">
+          <article>
+            <Landmark aria-hidden="true" />
+            <span className="heritage-year">1901</span>
+            <h3>A temple founded</h3>
+            <p>Vajiraramaya was established by Venerable Pelene Siri Vajirañāṇa Mahānāyaka Thera.</p>
+          </article>
+          <article>
+            <BookOpen aria-hidden="true" />
+            <span className="heritage-year">1924</span>
+            <h3>A library opened</h3>
+            <p>The Oriental Library opened to the public, with an early collection of around 2,000 books.</p>
+          </article>
+          <article>
+            <ScrollText aria-hidden="true" />
+            <span className="heritage-year">Today</span>
+            <h3>Preserving knowledge</h3>
+            <p>The collection brings together rare books, journals and ola-leaf manuscripts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section className="home-links page-width">
         <div className="section-heading">
           <div>
-            <p className="eyebrow"><span className="eyebrow-line" /> A shelf worth wandering</p>
-            <h2>Stories to meet<br />you <em>where you are.</em></h2>
+            <p className="eyebrow">Explore the library</p>
+            <h2>Find your way<br />to <em>something meaningful.</em></h2>
           </div>
-          <Link to="/catalogue" className="outline-button">Explore the catalogue <ArrowRight size={16} /></Link>
         </div>
-        <div className="book-grid">
-          {books.slice(0, 4).map((book, index) => <BookCard key={book.id} book={book} index={index} />)}
-        </div>
-      </section>
-
-      <section className="visit-band">
-        <div className="page-width visit-inner">
-          <div className="visit-icon"><Clock3 size={21} /></div>
-          <div>
-            <p className="eyebrow">Take your time</p>
-            <h2>There’s always room<br />for one more chapter.</h2>
-          </div>
-          <div className="visit-detail">
-            <span className="visit-detail-label">PLAN A VISIT</span>
-            <p>Find opening hours and a little help planning your first visit.</p>
-            <Link to="/hours" className="text-arrow">See when we’re open <ArrowRight size={15} /></Link>
-          </div>
-          <div className="visit-decoration">✳</div>
+        <div className="home-link-grid">
+          <Link to="/collection"><span>01</span><strong>Collection</strong><small>Explore the library’s subjects and heritage</small><ArrowRight /></Link>
+          <Link to="/services"><span>02</span><strong>Services</strong><small>Learn about support for readers and researchers</small><ArrowRight /></Link>
+          <Link to="/persons"><span>03</span><strong>Persons</strong><small>Meet the library’s patrons and leadership</small><ArrowRight /></Link>
         </div>
       </section>
     </>
