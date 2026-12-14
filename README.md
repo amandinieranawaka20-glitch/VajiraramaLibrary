@@ -1,8 +1,8 @@
-# Vajirarama Library
+# Siri Vajirārāma Library
 
-A React and JavaScript frontend concept for a public library website. It includes Home, About, Catalogue, Book Details, Availability, Contact, and Opening Hours pages, plus a system architecture illustration.
+A React website recreation for Siri Vajirārāma Library. The page structure follows the library website: Home, About, Persons, Collection, Services, Download, Publications, and Contact Us.
 
-The navigation, footer, and typography follow the visual direction of [vajiraramareact.vercel.app](https://vajiraramareact.vercel.app/), using Cormorant Garamond, Manrope, and Noto Sans Sinhala.
+Content and media were adapted from the public library website. The old website's casino/affiliate spam, sample catalogue data, and unverified opening hours are not reproduced. The published membership application PDFs are available locally from the Download page. The Publications page is a placeholder until the library provides publication records.
 
 ## Run locally
 
@@ -11,15 +11,9 @@ npm install
 npm run dev
 ```
 
-The catalogue and opening-hours details are illustrative sample content. Koha and the proposed Node.js/Express backend are not connected in this frontend-first version.
-
 ## Source structure
 
-- `src/components/` — shared navigation, footer, book cards, and page sections
-- `src/pages/` — route-level pages
-- `src/data/` — sample catalogue content
-- `src/styles.css` — shared theme and responsive styles
-
-## Architecture
-
-See [public/system-architecture.svg](./public/system-architecture.svg) for the frontend → backend → Koha architecture illustration.
+- `src/components/` — shared navigation, footer, and page banner
+- `src/pages/` — route-level pages matching the library navigation
+- `src/site.css` — shared layout, theme, and responsive styles
+- `public/` — library logo, portraits, collection photography, and membership forms
